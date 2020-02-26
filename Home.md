@@ -1,1 +1,3 @@
-Welcome to the rancho-web wiki!
+# 1.0.0
+(2020/02/26)<br>
+* 第一版发布
